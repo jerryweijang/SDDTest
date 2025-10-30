@@ -9,6 +9,25 @@
     "chat.tools.terminal.autoApprove": {
         ".specify/scripts/bash/": true,
         ".specify/scripts/powershell/": true
-    }
+    },
+    "_extensionProposedApi.github.vscode-pull-request-github": [
+        "chatSessionsProvider"
+    ],
+    "githubPullRequests.queries": [
+        {
+            "label": "Waiting For My Review",
+            "query": "is:open review-requested:${user}"
+        },
+        {
+            "label": "Assigned To Me",
+            "query": "is:open assignee:${user}"
+        },
+        {
+            "label": "Created By Me",
+            "query": "is:open author:${user}"
+        }
+    ],
+    "githubPullRequests.pullRequestDescription": "template",
+    "githubPullRequests.createOnPublishBranch": "never"
 }
 
